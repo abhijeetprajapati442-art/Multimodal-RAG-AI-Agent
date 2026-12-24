@@ -1,1 +1,4 @@
-.env'n.venv/'n_pycache_/
+﻿.env
+.venv/
+_pycache_/
+.idea/
